@@ -51,10 +51,10 @@ This page walks through the five main areas changed in this fork (relative to `m
   - Centred non-`L0` axes ease to their 50% range midpoint during peak crawl and stay parked there across video swaps.
   - Triggered Glans Protector / Head Play remains active across video/script swaps (governed by standard HR release hysteresis) without `easeToMs` bleed into full-range strokes, and holds `L0` **in place** across internal triggered swaps / HereSphere pauses instead of anchoring back to `0%` bottom.
   - In-session game rests (Oracle Purgatory / Edge Training recover) hold `L0` in place and rejoin smoothly.
-- **Endgames, Oracle & Climax UX:**
-  - **Follow Script** unrestricted endgame (`script-full`), configurable Oracle settings (`climaxBias`, `minEdges`, `allowSoftLanding`), and **Finished** reporting on the action button.
-  - Fixed Oracle Purgatory staying stuck when timer endgame fires, added Script-mode settle easing, guarded repeat Finish clicks during an active ending settle, and added allowlisted finish/state action telemetry.
-  - Added periodic climax voice cues, persistent `#climaxNotice` banner, and silent edge counting during unrestricted climax endgame.
+- **Endgames, Positive Conclusions & Oracle UX:**
+  - **Follow Script** unrestricted endgame (`script-full`) and configurable Oracle settings (`climaxBias`, `minEdges`, `allowSoftLanding`).
+  - **Positive endgame conclusion ("Endgame / Finished"):** Once an allowed endgame fires (`endgameFired` or `orgasmMode`), the amber **Accidental / Came Early** button automatically switches to a positive green **Endgame / Finished** button (host-only). Clicking it logs a positive `Climax` outcome without penalizing your Climax HR or bio-learning profile, eases the toys down cleanly over the settle window (including in Script mode), disables repeat Finish clicks while settling (keeping `STOP` active), and records allowlisted finish/settle/Oracle state events in exported session telemetry.
+  - Cleared stale `THE ORACLE: PURGATORY` state when timer endgame fires, and added periodic climax voice cues, a persistent `#climaxNotice` banner, and silent edge counting during unrestricted climax endgame.
 
 ---
 
