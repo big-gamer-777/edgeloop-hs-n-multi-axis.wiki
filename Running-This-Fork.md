@@ -33,8 +33,10 @@ EDGELOOP_LIBRARY="/path/to/your/library" npm run app
 ```
 
 - The host starts on `http://127.0.0.1:8787/` and opens your browser automatically.
+- **One-click launchers (requires Node.js 22+ installed — Node is not bundled):**
+  - **Windows:** Double-click `app\start.bat`
+  - **Linux / macOS:** Run `./app/start.sh` or `./start-local.sh`
 - Your library path, upstream HereSphere/DeoVR address, and relay port are saved locally in `app/app-state.json` (gitignored).
-- On Linux, you can also run `./start-local.sh`.
 
 ---
 
