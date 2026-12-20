@@ -6,6 +6,7 @@ This page is intended as a quick, honest reference for discussing this fork with
 
 ## Current Baseline & Divergence
 
+- **Runtime scope:** This fork is built and tested as a **local-only desktop app** (`npm run app` on `127.0.0.1:8787`), since HereSphere/DeoVR TCP sync, auto-follow library scanning, and the LAN timestamp relay require a local Node host. However, the multi-axis SR6 / T-Code modules (`tcode-streamer.js`, per-axis limits, peak crawl modes, Web Serial `BufferOverrunError` recovery) are 100% browser-native and could also be separated for hosted `edgeloop.app` if desired.
 - **Fork base:** `upstream/main` (`d3c5df3`)
 - **Upstream `main`:** `0` commits behind (clean fast-forward base, zero merge conflicts)
 - **Upstream `dev` (`deed25f`):** Upstream `dev` has moved significantly ahead of `main`, notably introducing:

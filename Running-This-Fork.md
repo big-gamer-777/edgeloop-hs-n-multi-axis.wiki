@@ -1,16 +1,19 @@
-# Running This Fork
+# Running This Fork (Local-Only App)
 
-This fork keeps EdgeLoop's zero-build, zero-dependency setup. You only need **Node.js 22+** (for the local app host and tests) and a **desktop Chromium browser** (Chrome or Microsoft Edge) for Web Serial and Web Bluetooth.
+This fork is designed to run **locally on your PC** (`http://127.0.0.1:8787/`) — there is no hosted web version, because HereSphere/DeoVR raw TCP sync, automatic library scanning, and the read-only LAN timestamp relay all run in the local Node.js host (`app/host.mjs`).
+
+It keeps EdgeLoop's zero-build, zero-dependency setup: you only need **Node.js 22+** and a **desktop Chromium browser** (Chrome or Microsoft Edge) for Web Serial and Web Bluetooth.
 
 ---
 
-## 1. Clone & Checkout the Branch
+## 1. Clone the Repo
 
 ```bash
 git clone https://github.com/big-gamer-777/edgeloop-hs-n-multi-axis.git
 cd edgeloop-hs-n-multi-axis
-git checkout heresphere-multi-axis-sr6
 ```
+
+*(Both `main` and `heresphere-multi-axis-sr6` point to the same clean build.)*
 
 ---
 
