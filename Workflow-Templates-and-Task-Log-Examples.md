@@ -1,6 +1,6 @@
 # Workflow Templates & Task Log Examples
 
-This page shows the exact templates used during development of this fork — kept outside the app repo so planning notes never clutter EdgeLoop's git tree — followed by two real, sanitized task logs from this fork.
+This page shows the exact templates used during development of this fork — kept outside the app repo so planning notes never clutter EdgeLoop's git tree — followed by two real, sanitized task logs from this fork. For the full chronological list of all 26 completed tasks, see **[Completed Task Archive](Completed-Task-Archive)**.
 
 ---
 
