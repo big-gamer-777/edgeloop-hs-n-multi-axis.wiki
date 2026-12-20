@@ -18,6 +18,7 @@ The primary goal of this fork was to make EdgeLoop feel seamless for **HereSpher
 
 1. **[What Changed — Feature Breakdown](What-Changed-Feature-Breakdown)** — Detailed walkthrough of every feature group and its design rationale.
 2. **[How This Fork Was Built](How-This-Fork-Was-Built)** — Transparent overview of the AI-assisted workflow, backlog/ADR process, and protocol references used.
-3. **[Safety Guardrails & Verification](Safety-Guardrails-and-Verification)** — Hardware safety invariants, automated testing, and live testing setup (SR6 + Intiface vibrator + Quest 2 / HereSphere).
-4. **[Upstream Alignment & Integration Notes](Upstream-Alignment-and-Integration-Notes)** — Honest comparison against `upstream/main` and `upstream/dev`, conflict audit, and ideas for cherry-picking or splitting features.
-5. **[Running This Fork](Running-This-Fork)** — Quick local setup for trying out the branch (`npm run app`, `EDGELOOP_LIBRARY`, HereSphere/MFP relay, and running tests).
+3. **[Workflow Templates & Task Log Examples](Workflow-Templates-and-Task-Log-Examples)** — Concrete backlog and task-log templates plus two real archived task logs from this fork.
+4. **[Safety Guardrails & Verification](Safety-Guardrails-and-Verification)** — Hardware safety invariants, automated testing, and live testing setup (SR6 + Intiface vibrator + Quest 2 / HereSphere).
+5. **[Upstream Alignment & Integration Notes](Upstream-Alignment-and-Integration-Notes)** — Honest comparison against `upstream/main` and `upstream/dev`, conflict audit, and ideas for cherry-picking or splitting features.
+6. **[Running This Fork](Running-This-Fork)** — Quick local setup for trying out the branch (`npm run app`, `EDGELOOP_LIBRARY`, HereSphere/MFP relay, and running tests).

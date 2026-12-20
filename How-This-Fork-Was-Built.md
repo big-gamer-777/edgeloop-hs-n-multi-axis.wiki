@@ -33,3 +33,9 @@ To keep changes organized across many sessions without cluttering the app reposi
    - Features were tested on real hardware (**SR6 + Intiface vibrator + Meta Quest 2 running HereSphere**), and issues discovered in live sessions (such as Oracle Purgatory staying stuck on endgame, `L0` anchoring back to `0%` on a triggered video swap, or Web Serial `BufferOverrunError` during `confirm()`) were logged, reproduced in unit tests, and fixed.
 5. **Pre-upload hygiene & privacy pass:**
    - Before pushing `heresphere-multi-axis-sr6` to this fork, local-only launcher artifacts and personal paths were stripped, the branch was cleanly squashed onto `upstream/main` (`d3c5df3`), and the full commit history was scanned to verify zero personal identifying information.
+
+---
+
+## Templates & Real Examples
+
+See **[Workflow Templates & Task Log Examples](Workflow-Templates-and-Task-Log-Examples)** for the exact backlog and active task-log templates used here, along with two real archived task logs from this fork.
